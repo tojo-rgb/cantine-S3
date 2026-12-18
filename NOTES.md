@@ -8,6 +8,7 @@
 | Étudiant B | RANDRIAMANANTSOA Nampoina Sarobidy | ETU004991 | À renseigner |
 
 Adresse du dépôt public : à renseigner après sa création.
+https://github.com/tojo-rgb/cantine-S3.git
 
 ## Questions de réflexion — niveau 1
 
